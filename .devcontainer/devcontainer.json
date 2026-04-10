@@ -6,7 +6,11 @@
   "features": {
     "ghcr.io/tailscale/codespace/tailscale": {
       "version": "latest"
-    }
+    },
+    "ghcr.io/wandb/catnip/feature:1": {}
   },
-  "postCreateCommand": "sudo tailscale up --advertise-exit-node"
+  "postCreateCommand": "sudo tailscale up --advertise-exit-node",
+  "forwardPorts": [
+    6369
+  ]
 }
